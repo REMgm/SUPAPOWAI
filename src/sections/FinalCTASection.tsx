@@ -74,7 +74,7 @@ export default function FinalCTASection({ className }: Props) {
             </span>
           </div>
           <p className="text-xs text-spw-text-muted">
-            Built by Monks 4.0  ·  Agentic Transformation Practice  ·  2026
+            Built by 8NTIC Quantum Intelligence Research  ·  2026
           </p>
         </div>
       </div>

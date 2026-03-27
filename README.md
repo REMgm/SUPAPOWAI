@@ -31,4 +31,4 @@ npx vercel
 - GSAP ScrollTrigger animations
 - Lucide React icons
 
-## Monks 4.0 | Agentic Transformation Practice
+## 8NTIC Quantum Intelligence Research
