@@ -1,0 +1,89 @@
+/* SUPAPOWAI App Styles */
+
+/* Gradient radial background */
+.bg-gradient-radial {
+  background: radial-gradient(ellipse at center, var(--tw-gradient-from) 0%, var(--tw-gradient-to) 70%);
+}
+
+/* Smooth section transitions */
+section {
+  will-change: transform;
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(244, 246, 255, 0.18);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+}
+
+/* Button interactions */
+button {
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Code block styling */
+code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Scrollbar styling for code blocks */
+pre::-webkit-scrollbar,
+div::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+pre::-webkit-scrollbar-track,
+div::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+pre::-webkit-scrollbar-thumb,
+div::-webkit-scrollbar-thumb {
+  background: rgba(244, 246, 255, 0.1);
+  border-radius: 3px;
+}
+
+pre::-webkit-scrollbar-thumb:hover,
+div::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 246, 255, 0.2);
+}
+
+/* Selection styling */
+::selection {
+  background: rgba(255, 45, 143, 0.3);
+  color: #F4F6FF;
+}
+
+/* Focus styling */
+*:focus-visible {
+  outline: 2px solid #FF2D8F;
+  outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .grain-overlay {
+    display: none;
+  }
+}
